@@ -8,7 +8,7 @@ recolored to a fresh-water aqua + mineral-green palette on clean white.
 - **Phone (all display + tel/sms + JSON-LD):** (941) 493-0301
 - **Address:** 2131 S Tamiami Trl, Venice, FL 34293
 - **Rating shown:** 4.8 ★ across 20 Google reviews (≥4.4, shown)
-- **Fonts (assigned):** Snowburst One (display) + Noto Serif Dogra (body)
+- **Fonts (assigned):** Quicksand (display) + Nunito Sans (body)
 - **Palette:** fresh aqua (#0e97ce / #0a6f9e / #08587e), mineral green accent (#14b39a / #0e8d7a), deep water navy (#0c2b3b / #082230), soft aqua tint (#eaf6fc)
 - **Tier:** 1
 - Self-contained `index.html` + `styles.css` + `script.js`, works from `file://` and with JS disabled
@@ -47,7 +47,7 @@ own installed work and its storefront.
 - No fixed bottom mobile call bar (banned 8/3). The header "Call today" CTA is the persistent contact affordance —
   flush right always, alongside the hamburger; brand name ≤2 lines, never clipped.
 - No owner-personality section. Real business phone in all display text + tel:/sms: links + JSON-LD.
-- Tier-1 system: airy Snowburst One display headlines, one-shot blur/scale scroll reveals (rootMargin +12%,
+- Tier-1 system: clean Quicksand display headlines, one-shot blur/scale scroll reveals (rootMargin +12%,
   reduced-motion gated), layered soft shadows, gradient icon chips, alternating white / soft-aqua bands,
   glass hero trust chip, sheen-sweep primary CTA.
 - Verified with puppeteer-core + Edge at 390 / 1366×768 / 1440×900 — zero horizontal overflow at all widths;
